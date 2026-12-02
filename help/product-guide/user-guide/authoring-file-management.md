@@ -22,9 +22,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 43e3af5a6d753e6124acf1d56e99497f6b9c4cd9
+source-git-commit: 042d1c46026ea8994a2b639f64b1dc2bde344cd4
 workflow-type: tm+mt
-source-wordcount: '3598'
+source-wordcount: '3550'
 ht-degree: 0%
 ---
 # 管理檔案和資料夾 {#id2116G0L08XA}
@@ -82,17 +82,16 @@ Assets UI中資料夾的複製 — 貼上作業會在背景以非同步方式執
 
   如果您選擇&#x200B;**保留兩個檔案\(s\)**&#x200B;選項，則會以尾碼\（如filename0.extension\）建立檔案的新復本。 新的UUID也會指派給新複製的檔案。
 
-  使用「覆寫現有檔案」選項，如果您選擇從現有的工作副本建立版本的選項，則也會從檔案的工作副本建立新版本。
-
   >[!NOTE]
   >
-  > **您的管理員必須啟用**&#x200B;為上傳的檔案建立新版本。 如果啟用此功能，則會建立上傳檔案的新版本。 如果取消選取選項，則不會建立已上傳檔案的版本。 如需詳細資訊，請檢視「安裝與設定Adobe Experience Manager Guides as a Cloud Service」中的&#x200B;*為上傳的檔案建立新版本*&#x200B;區段。
+  ><i>注意：將為上傳的檔案建立新版本。</i> 當您的管理員啟用&#x200B;**為已上傳的檔案建立新版本(create.ver.new.content)**&#x200B;功能時，就會顯示訊息。 啟用此功能後，會為上傳的檔案建立新版本。 如需詳細資訊，請檢視「版本管理」文章中的[為已上傳的檔案建立新版本](../install-conf-guide/version-management.md#create-new-version-for-uploaded-file)區段。
+
 
   如果檔案已由其他使用者取出以進行編輯，而您嘗試上傳並覆寫現有檔案，則檔案會失敗並顯示錯誤。
 
   >[!NOTE]
   >
-  >您的管理員必須停用&#x200B;**在上傳時覆寫取出檔案**&#x200B;功能。 如果啟用此功能，您可以覆寫出庫檔案。 如果未啟用該功能，則不會覆寫出庫的檔案。 如需詳細資訊，請檢視安裝與設定Adobe Experience Manager Guides as a Cloud Service中的&#x200B;*上傳時覆寫取出檔案*。
+  >您的管理員必須停用&#x200B;**在上傳時覆寫取出檔案**&#x200B;功能。 如果啟用此功能，您可以覆寫出庫檔案。 如果未啟用該功能，則不會覆寫出庫的檔案。 如需詳細資訊，請檢視「版本管理」文章中[Overwrite Checked File on Upload](../install-conf-guide/version-management.md#overwrite-checked-out-file-on-upload)。
 
 
 - *在不同位置拖放檔案*：已建立檔案的新復本，且已在新位置為其指派新的UUID。 在這裡，檔案名稱與原始檔案名稱相同。
@@ -106,7 +105,7 @@ Assets UI中資料夾的複製 — 貼上作業會在背景以非同步方式執
 
 覆寫檔案時，檔案名稱或其UUID不會變更。
 
-**您的管理員必須啟用**&#x200B;為上傳的檔案建立新版本。 如果啟用此功能，則會建立上傳檔案的新版本。 如果取消選取選項，則不會建立已上傳檔案的版本。 如需詳細資訊，請檢視「安裝與設定Adobe Experience Manager Guides as a Cloud Service」中的&#x200B;*為已上傳的檔案建立新版本*&#x200B;區段。
+><i>注意：將為上傳的檔案建立新版本。</i> 當您的管理員啟用&#x200B;**為已上傳的檔案建立新版本(create.ver.new.content)**&#x200B;功能時，就會顯示訊息。 啟用此功能後，會為上傳的檔案建立新版本。 如需詳細資訊，請檢視「版本管理」文章中的[為已上傳的檔案建立新版本](../install-conf-guide/version-management.md#create-new-version-for-uploaded-file)區段。
 
 
 *在不同位置拖放檔案*：您有&#x200B;**覆寫現有檔案\(s\)**、**將檔案移動到新位置\(s\)的選項**。
@@ -117,7 +116,7 @@ Assets UI中資料夾的複製 — 貼上作業會在背景以非同步方式執
 
 如果您選擇&#x200B;**將檔案移動到新位置**&#x200B;選項，則現有檔案會移動到目前位置，然後會由正在上傳的檔案覆寫。 將檔案移動到新位置不會中斷來自或到檔案的任何現有參照。
 
-透過取代或移動檔案，如果您選擇從現有副本建立版本的選項，則會從檔案的工作副本建立新版本；新檔案會在現有位置被取代或移動到新位置。
+><i>注意：將為上傳的檔案建立新版本。</i> 當您的管理員啟用&#x200B;**為已上傳的檔案建立新版本(create.ver.new.content)**&#x200B;功能時，就會顯示訊息。 啟用此功能後，會為上傳的檔案建立新版本。 如需詳細資訊，請檢視「版本管理」文章中的[為已上傳的檔案建立新版本](../install-conf-guide/version-management.md#create-new-version-for-uploaded-file)區段。
 
 ## 大量移動檔案 {#move-files-bulk}
 
@@ -146,9 +145,9 @@ Experience Manager Guides隨附大量移動工具，可協助管理員將具有�
 
 若要大量移動檔案，請執行下列步驟：
 
-1. 選取頂端的Adobe Experience Manager標誌，然後選擇&#x200B;**工具**。
-1. 從工具清單中選取&#x200B;**指南**。
-1. 選取&#x200B;**大量移動工具**&#x200B;圖磚。
+1. Select頂端的Adobe Experience Manager標誌，然後選擇&#x200B;**工具**。
+1. 工具清單中的Select **指南**。
+1. Select **大量移動工具**&#x200B;圖磚。
 1. 會根據您的設定顯示「大量移動工具」頁面。 在&#x200B;**大量移動工具**&#x200B;頁面上提供下列詳細資料：
 
    <details>
@@ -168,7 +167,7 @@ Experience Manager Guides隨附大量移動工具，可協助管理員將具有�
 
    - **Source路徑\(s\)**：指定您要移動的資料夾位置。
 
-     - 選取&#x200B;**瀏覽資料夾**  <img src="images/browse-folder-icon.svg" width="25">以開啟&#x200B;**選取路徑**&#x200B;對話方塊。 選取您要移動的資料夾，然後選擇&#x200B;**選取**&#x200B;以完成程式。 您可以在路徑瀏覽器中選取放置在不同位置的多個資料夾。 所選資料夾的路徑將會保留，讓您在重新開啟對話方塊時可以輕鬆檢閱或修改它們。
+     - Select **瀏覽資料夾**  <img src="images/browse-folder-icon.svg" width="25">以開啟&#x200B;**Select路徑**&#x200B;對話方塊。 Select您要移動的資料夾，並選擇&#x200B;**Select**&#x200B;以完成此程式。 您可以在路徑瀏覽器中選取放置在不同位置的多個資料夾。 所選資料夾的路徑將會保留，讓您在重新開啟對話方塊時可以輕鬆檢閱或修改它們。
 
      - 您也可以鍵入或複製並貼上來源位置。 按Enter將資料夾新增至清單。
 
@@ -178,13 +177,13 @@ Experience Manager Guides隨附大量移動工具，可協助管理員將具有�
 
    - **目的地路徑**：指定您要移動來源資料夾的位置。
 
-     - 選取&#x200B;**瀏覽資料夾** <img src="images/browse-folder-icon.svg" width="25">以開啟瀏覽檔案對話方塊。 選取您要移動來源資料夾的位置。 並選擇「選取」以完成處理。
+     - Select **瀏覽資料夾** <img src="images/browse-folder-icon.svg" width="25">以開啟瀏覽檔案對話方塊。 Select您要移動來源資料夾的位置。 並選擇Select以完成此程式。
      - 您也可以輸入或複製並貼上目的地路徑。
 
      選取的資料夾會與其路徑一起顯示在文字方塊中。
 
 
-   - 選取&#x200B;**大量移動**。
+   - Select **大量移動**。
 
      系統開始將檔案從來源移動到目的地位置。 程式完成後，頁面右側會顯示移動程式的摘要。
 
@@ -217,7 +216,7 @@ Experience Manager Guides隨附大量移動工具，可協助管理員將具有�
 
    - **Source路徑\(s\)**：指定您要移動的資料夾位置。
 
-     - 選取&#x200B;**瀏覽資料夾**  <img src="images/browse-folder-icon.svg" width="25">以開啟&#x200B;**選取路徑**&#x200B;對話方塊。 選取您要移動的資料夾，然後選擇&#x200B;**選取**&#x200B;以完成程式。 您可以在路徑瀏覽器中選取放置在不同位置的多個資料夾。 所選資料夾的路徑將會保留，讓您在重新開啟對話方塊時可以輕鬆檢閱或修改它們。
+     - Select **瀏覽資料夾**  <img src="images/browse-folder-icon.svg" width="25">以開啟&#x200B;**Select路徑**&#x200B;對話方塊。 Select您要移動的資料夾，並選擇&#x200B;**Select**&#x200B;以完成此程式。 您可以在路徑瀏覽器中選取放置在不同位置的多個資料夾。 所選資料夾的路徑將會保留，讓您在重新開啟對話方塊時可以輕鬆檢閱或修改它們。
 
      - 您也可以鍵入或複製並貼上來源位置。 按Enter將資料夾新增至清單。
 
@@ -227,12 +226,12 @@ Experience Manager Guides隨附大量移動工具，可協助管理員將具有�
 
    - **目的地路徑**：指定您要移動來源資料夾的位置。
 
-     - 選取&#x200B;**瀏覽資料夾** <img src="images/browse-folder-icon.svg" width="25">以開啟瀏覽檔案對話方塊。 選取您要移動來源資料夾的位置。 並選擇「選取」以完成處理。
+     - Select **瀏覽資料夾** <img src="images/browse-folder-icon.svg" width="25">以開啟瀏覽檔案對話方塊。 Select您要移動來源資料夾的位置。 並選擇Select以完成此程式。
      - 您也可以輸入或複製並貼上目的地路徑。
 
        選取的資料夾會與其路徑一起顯示在文字方塊中。
 
-   - 選取&#x200B;**大量移動**。
+   - Select **大量移動**。
 
      系統開始將檔案從來源移動到目的地位置。 程式完成後，頁面右側會顯示移動程式的摘要。
      ![](images/bulk-move-summary-non-uuid.png){width="650" align="center"}
@@ -264,7 +263,7 @@ Experience Manager Guides隨附大量移動工具，可協助管理員將具有�
 
    ![](images/dita-element-search.png){width="450" align="center"}
 
-1. *\（選擇性\）*&#x200B;在&#x200B;**選取搜尋目錄**&#x200B;欄位中，瀏覽您要搜尋的位置。
+1. *\（選擇性\）*&#x200B;在&#x200B;**Select搜尋目錄**&#x200B;欄位中，瀏覽您要搜尋的位置。
 
 1. 在&#x200B;**DITA元素**&#x200B;篩選中，提供&#x200B;**元素名稱**、**屬性**&#x200B;以及您要搜尋的值。 例如，若要搜尋具有`author`個元素（屬於`@type`建立者）的檔案，您必須提供如下列熒幕擷取畫面所示的資訊：
 
@@ -287,7 +286,7 @@ Experience Manager Guides隨附大量移動工具，可協助管理員將具有�
 
 1. 開啟Assets UI。
 
-1. 在左側邊欄中選取&#x200B;**篩選器**。
+1. 左側邊欄中的Select **篩選器**。
 1. 在搜尋列中輸入您的搜尋關鍵字。
 1. 從左側邊欄套用所需的篩選器。
 
@@ -353,7 +352,7 @@ Adobe Experience Manager Guides可讓您預覽非DITA檔案、檢視其版本記
 
    ![](images/version-management-non-dita-files-editor.png){width="650" align="center"}
 
-3. 從工具列選取&#x200B;**功能表**&#x200B;下拉式清單，然後選擇下列其中一個選項：
+3. Select工具列中的&#x200B;**功能表**&#x200B;下拉式清單，然後選擇下列其中一個選項：
 
    - **版本記錄**：開啟[版本記錄]對話方塊，您可以在此檢視檔案的可用版本，以及相關的標籤和註解。 您可以比較版本並還原至較早版本。
 
@@ -368,7 +367,7 @@ Adobe Experience Manager Guides可讓您預覽非DITA檔案、檢視其版本記
 執行以下步驟來檢視非DITA檔案的版本記錄：
 
 1. 存取&#x200B;**Assets UI**&#x200B;中的檔案。
-1. 選取您要檢視其版本記錄的檔案。
+1. Select您要檢視其版本記錄的檔案。
 1. 在左側邊欄中，選取&#x200B;**版本記錄**&#x200B;並選取版本。
 1. 您也可以在「版本記錄」下檢視不同版本的縮圖。
 
