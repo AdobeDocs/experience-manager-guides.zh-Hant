@@ -2,9 +2,9 @@
 user-guide-title: Experience Manager Guides
 user-guide-description: 閱讀 Adobe Experience Manager Guides 產品文件
 breadcrumb-title: AEM Guides 文件
-source-git-commit: f3225fd7090ddfdcba5ec80908d9e300520ae995
+source-git-commit: ab106760f98eb0bb6f7bbabd2bf18506ecbff0a5
 workflow-type: tm+mt
-source-wordcount: '2710'
+source-wordcount: '2716'
 ht-degree: 10%
 ---
 
@@ -650,6 +650,7 @@ ht-degree: 10%
     - [AEM Guides中的發佈](./knowledge-base/expert-sessions/publishing-in-aem-guides-aug25.md)
     - [AEM Guides中的內容檢閱](./knowledge-base/expert-sessions/review-in-aem-guides-jan2026.md)
     - [AEM GUIDES - MCP](./knowledge-base/expert-sessions/guides-mcp-oct2026.md)
+    - [AEM Guides - Rest和Java API](./knowledge-base/expert-sessions/guides-apis-nov2026.md)
   - 文章 {#kb-articles}
     - [概觀](./knowledge-base/kb-articles/introduction.md)
     - 製作 {#authoring}
@@ -676,7 +677,7 @@ ht-degree: 10%
           - [標籤](./guides-ui-extensions/aem_guides_framework/components/label.md)
           - [清單](./guides-ui-extensions/aem_guides_framework/components/list.md)
           - [文字區域](./guides-ui-extensions/aem_guides_framework/components/textarea.md)
-        - Widget {#framework-widgets}
+        - 小工具 {#framework-widgets}
           - [轉譯Widget](./guides-ui-extensions/aem_guides_framework/Widgets/rendering-widget.md)
           - [基本Widget](./guides-ui-extensions/aem_guides_framework/Widgets/basic-widget.md)
         - [編輯器2.0的擴充框架變更](./guides-ui-extensions/getting-started/editor-extension-guide.md)
