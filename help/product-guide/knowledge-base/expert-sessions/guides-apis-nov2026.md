@@ -3,11 +3,10 @@ title: AEM GUIDES - API
 description: 瞭解如何連結supply chain內容與AEM Guides REST API和Java SDK，以自動化內容擷取、翻譯、發佈和資產後處理
 feature: Developer Tools, APIs
 role: Developer, Admin, Leader
-source-git-commit: 8c50bc1d9bac7fa3ce07a3313458110fb5330727
+source-git-commit: 083e48222bff829960500765eb5a9cd6dfdd1bda
 workflow-type: tm+mt
 source-wordcount: '411'
 ht-degree: 0%
-
 ---
 
 # 將內容supply chain與AEM Guides API連線
