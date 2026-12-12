@@ -19,7 +19,7 @@ ht-degree: 0%
 
 ## 工作階段錄製
 
->[!VIDEO](https://video.tv.adobe.com/v/3509172/java-api-guides-api-rest-api)
+>[!VIDEO](https://video.tv.adobe.com/v/3509181?captions=chi_hant)
 
 ## 反白顯示
 
