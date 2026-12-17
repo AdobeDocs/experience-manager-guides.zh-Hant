@@ -14,9 +14,9 @@ feature_v2:
 role_v2:
   - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
     internal-label: Leader
-source-git-commit: a3144f0078b2073289043befacc5e2358b9c0e02
+source-git-commit: 01a88b2120f156893f2346b5ee1a668b54936fb1
 workflow-type: tm+mt
-source-wordcount: '816'
+source-wordcount: '892'
 ht-degree: 0%
 ---
 # 已修正5.2.0 Service Pack 3版本（2026年11月）中的問題
@@ -69,6 +69,11 @@ ht-degree: 0%
 - 「移動API」、「重新命名API」和Assets UI可防止將檔案名稱為GUID的DITA資產重新命名為人類看得懂的檔案名稱。 Assets現在可重新命名為人類看得懂的檔案名稱，不過仍不允許將GUID型檔案名稱重新命名為其他的GUID型檔案名稱。 (GUIDES-43006， GUIDES-59684)
 - 從非UUID設定移轉至UUID設定的非DITA資產（例如影像）恢復或分支至其他版本時，其UUID會變更。 不再解析資產的現有參照，且影像在參照該資產的主題中顯示為已損毀。 (GUIDES-58414)
 - 安裝Experience Manager Guides Service Pack會從AEM **工具**&#x200B;區段中移除先前安裝的外部工具，例如ACS Commons。 (GUIDES-60365)
+
+## 氧氣聯結器
+
+- 使用UUID AEM Guides聯結器在Oxygon XML Author中開啟大型DITA地圖時，Oxygon會停止回應，且取出地圖的時間會比預期長。 (GUIDES-13646)
+- 在編寫透過Ourney XML Author中的UUID AEM Guides聯結器開啟的檔案時，「屬性選擇器」只會顯示全域資料夾設定檔的屬性值。 不會顯示套用至檔案資料夾的資料夾層級設定檔中定義的值。 (GUIDES-62204)
 
 ## 已知問題
 
