@@ -14,16 +14,16 @@ feature_v2:
 role_v2:
   - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
     internal-label: Leader
-source-git-commit: 429d2abf0aad8722ac30c08c9c9d134be0759ff4
+source-git-commit: 01a88b2120f156893f2346b5ee1a668b54936fb1
 workflow-type: tm+mt
-source-wordcount: '1181'
+source-wordcount: '1257'
 ht-degree: 0%
 ---
 # 已修正5.2.0 Service Pack 1版本（2026年9月）中的問題
 
 本文章說明5.2.0 Service Pack 1版本不同區域所修正的Adobe Experience Manager Guides錯誤。
 
-瞭解5.2.0 Service Pack 1版本[&#128279;](upgrade-instructions-5-2-0-sp1.md)的升級指示。
+瞭解5.2.0 Service Pack 1版本](upgrade-instructions-5-2-0-sp1.md)的[升級指示。
 
 ## 製作
 
@@ -70,6 +70,11 @@ ht-degree: 0%
 - 使用`scope="external"`作為主題或地圖中DAM內容的參照會導致資產的相對路徑被GUID取代。 (GUIDES-35605)
 - 針對UUID移轉前建立的內容，下載包含&#x200B;**保留檔案階層**&#x200B;和&#x200B;**使用實際檔案名稱**&#x200B;選項的地圖，會將`topicref`、`xref`和`conref`元素的`href`個值（包含`scope="external"`）錯誤地轉換為GUID型檔案名稱，而非保留原始的相對檔案路徑。 因此，外部參照會中斷。 (GUIDES-46526)
 - 透過Assets UI上傳資產時，不會顯示上傳狀態。 （指南–7207）
+
+## 氧氣聯結器
+
+- 使用UUID AEM Guides聯結器在Oxygon XML Author中開啟大型DITA地圖時，Oxygon會停止回應，且取出地圖的時間會比預期長。 (GUIDES-13646)
+- 在編寫透過Ourney XML Author中的UUID AEM Guides聯結器開啟的檔案時，「屬性選擇器」只會顯示全域資料夾設定檔的屬性值。 不會顯示套用至檔案資料夾的資料夾層級設定檔中定義的值。 (GUIDES-62204)
 
 ## 已知問題
 
